@@ -170,7 +170,7 @@ healthcare-operations-sql-analytics/
     │   ├── facility_rankings.csv
     │   ├── health_index.csv
     │   ├── risk_flags.csv              → Executive Risk Summary Export
-    |   ├── operational_risk_flags.csv  → Detailed Operational Risk Analysis
+    │   ├── operational_risk_flags.csv  → Detailed Operational Risk Analysis
     │   ├── executive_kpis.csv
     │   └── bottleneck_analysis.csv
     │
@@ -185,6 +185,14 @@ healthcare-operations-sql-analytics/
     └── output_interpretation.md
 ```
 ---
+
+### CSV Outputs
+
+- risk_flags.csv — Executive risk summary export
+- operational_risk_flags.csv — Detailed operational risk analysis
+
+---
+
 # Sample Outputs
 
 ## Facility Rankings
@@ -206,23 +214,6 @@ healthcare-operations-sql-analytics/
 ## Operational Friction Analysis
 
 ![Operational Friction Analysis](outputs/screenshots/operational_friction_analysis.png)
-
----
-
-# Interactive Dashboard
-
-The repository includes a Streamlit dashboard that provides:
-
-- Executive KPI monitoring
-- Facility rankings
-- Operational risk flags
-- Healthcare Operations Health Index
-- Referral analytics
-
-Run locally:
-
-```bash
-streamlit run dashboard/app.py
 
 ---
 
