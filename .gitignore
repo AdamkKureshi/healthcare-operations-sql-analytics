@@ -49,3 +49,8 @@ Thumbs.db
 build/
 dist/
 *.egg-info/
+
+# Archive files
+*.zip
+*.rar
+*.7z
