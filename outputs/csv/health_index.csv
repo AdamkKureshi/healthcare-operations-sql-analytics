@@ -1,0 +1,6 @@
+facility_name,facility_type,district,avg_waiting_minutes,completed_referrals,unresolved_referrals,unresolved_lab_orders,healthcare_operations_health_index
+Jinnah Hospital Lahore,Tertiary Hospital,Lahore,20,0,0,0,75
+Mayo Hospital Lahore,Tertiary Hospital,Lahore,45,0,0,0,65
+CityCare Clinic,Private Clinic,Lahore,25,0,1,0,65
+THQ Kasur,THQ Hospital,Kasur,70,2,0,1,45
+BHU Pattoki,BHU,Kasur,70,0,1,1,35

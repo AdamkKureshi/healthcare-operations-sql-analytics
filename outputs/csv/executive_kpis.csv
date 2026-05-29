@@ -1,0 +1,21 @@
+total_facilities,total_patients,total_visits,total_referrals,total_lab_orders,visit_completion_rate_percent,referral_completion_rate_percent,unresolved_referrals,unresolved_lab_orders
+5,6,6,4,4,83.33,50,2,2
+district,total_facilities,total_visits,total_referrals,referral_completion_rate_percent,unresolved_referrals,avg_waiting_minutes,,
+Lahore,3,3,1,0,1,30,,
+Kasur,2,3,3,66.67,1,70,,
+facility_name,facility_type,district,avg_waiting_minutes,delayed_visits,unresolved_referrals,unresolved_lab_orders,executive_attention_score,executive_attention_flag
+BHU Pattoki,BHU,Kasur,70,0,1,1,2,Monitor Closely
+THQ Kasur,THQ Hospital,Kasur,70,1,0,1,2,Monitor Closely
+CityCare Clinic,Private Clinic,Lahore,25,0,1,0,1,Monitor Closely
+Jinnah Hospital Lahore,Tertiary Hospital,Lahore,20,0,0,0,0,Stable
+Mayo Hospital Lahore,Tertiary Hospital,Lahore,45,0,0,0,0,Stable
+origin_facility,destination_facility,origin_district,destination_district,total_referrals,completed_referrals,unresolved_referrals,referral_completion_rate_percent,
+BHU Pattoki,THQ Kasur,Kasur,Kasur,1,0,1,0,
+CityCare Clinic,Mayo Hospital Lahore,Lahore,Lahore,1,0,1,0,
+THQ Kasur,Jinnah Hospital Lahore,Kasur,Lahore,1,1,0,100,
+THQ Kasur,Mayo Hospital Lahore,Kasur,Lahore,1,1,0,100,
+service_category,service_name,total_service_visits,completed_visits,delayed_visits,service_delay_rate_percent,,,
+Outpatient,General OPD,3,3,0,0,,,
+Emergency,Emergency Care,1,1,0,0,,,
+Public Health,TB Screening,1,1,0,0,,,
+Women Health,Maternal Health,1,0,1,100,,,

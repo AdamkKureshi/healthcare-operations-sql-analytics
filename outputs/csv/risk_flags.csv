@@ -1,0 +1,6 @@
+facility_name,facility_type,district,avg_waiting_minutes,unresolved_referrals,unresolved_lab_orders,operational_risk_flag
+"BHU Pattoki",BHU,Kasur,70.0,1,1,"High Risk"
+"THQ Kasur","THQ Hospital",Kasur,70.0,0,1,"High Risk"
+"Mayo Hospital Lahore","Tertiary Hospital",Lahore,45.0,0,0,"Moderate Risk"
+"CityCare Clinic","Private Clinic",Lahore,25.0,1,0,"Moderate Risk"
+"Jinnah Hospital Lahore","Tertiary Hospital",Lahore,20.0,0,0,"Low Risk"

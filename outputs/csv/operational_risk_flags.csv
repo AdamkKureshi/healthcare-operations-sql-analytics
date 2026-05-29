@@ -1,0 +1,23 @@
+facility_name,facility_type,district,avg_waiting_minutes,delayed_visits,unresolved_referrals,unresolved_lab_orders,operational_risk_flag
+"THQ Kasur","THQ Hospital",Kasur,70.0,2,0,1,"High Risk"
+"BHU Pattoki",BHU,Kasur,70.0,0,1,1,"High Risk"
+"Mayo Hospital Lahore","Tertiary Hospital",Lahore,45.0,0,0,0,"Moderate Risk"
+"CityCare Clinic","Private Clinic",Lahore,25.0,0,1,0,"Moderate Risk"
+"Jinnah Hospital Lahore","Tertiary Hospital",Lahore,20.0,0,0,0,"Low Risk"
+referral_id,patient_name,origin_facility,destination_facility,referral_date,completion_date,referral_status,referral_risk_flag
+1,"Sara Khan","THQ Kasur","Mayo Hospital Lahore",2026-05-01,2026-05-04,Completed,"On Track"
+2,"Ahmed Bilal","BHU Pattoki","THQ Kasur",2026-05-02,,Pending,"Requires Follow-Up"
+3,"Fatima Noor","THQ Kasur","Jinnah Hospital Lahore",2026-05-03,2026-05-05,Completed,"On Track"
+4,"Ali Raza","CityCare Clinic","Mayo Hospital Lahore",2026-05-04,,Delayed,"Requires Follow-Up"
+lab_order_id,patient_name,facility_name,test_name,order_date,result_date,lab_status,lab_risk_flag
+1,"Ali Raza","Mayo Hospital Lahore",CBC,2026-05-01,2026-05-01,Completed,"Completed On Time"
+2,"Sara Khan","THQ Kasur","TB GeneXpert",2026-05-01,2026-05-03,Completed,"Completed On Time"
+3,"Ahmed Bilal","BHU Pattoki","Blood Sugar",2026-05-02,,Pending,"Diagnostic Delay Risk"
+4,"Fatima Noor","THQ Kasur",Ultrasound,2026-05-03,,Delayed,"Diagnostic Delay Risk"
+appointment_id,patient_name,facility_name,appointment_date,appointment_type,appointment_status,appointment_risk_flag
+1,"Ali Raza","Mayo Hospital Lahore",2026-05-01,Walk-in,Completed,Completed
+2,"Sara Khan","THQ Kasur",2026-05-01,Referral,Completed,Completed
+3,"Ahmed Bilal","BHU Pattoki",2026-05-02,Walk-in,"No Show","Attendance Risk"
+4,"Hina Javed","Jinnah Hospital Lahore",2026-05-02,Emergency,Completed,Completed
+5,"Usman Tariq","CityCare Clinic",2026-05-03,"Private Appointment",Completed,Completed
+6,"Fatima Noor","THQ Kasur",2026-05-03,Referral,Delayed,"Delayed Attendance"

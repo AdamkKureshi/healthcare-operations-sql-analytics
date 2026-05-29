@@ -1,0 +1,51 @@
+# Python
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environments
+
+venv/
+.venv/
+env/
+
+# IDE Files
+
+.vscode/
+.idea/
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# Environment Variables
+
+.env
+
+# Streamlit Cache
+
+.streamlit/secrets.toml
+
+# Temporary Files
+
+*.tmp
+*.log
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# SQLite Journals
+# (Keep the actual database file in GitHub)
+
+*.db-journal
+*.sqlite-journal
+
+# Build Artifacts
+
+build/
+dist/
+*.egg-info/
